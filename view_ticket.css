@@ -1,0 +1,123 @@
+ body {
+        margin: 0;
+        font-family: "Segoe UI", Arial, sans-serif;
+        background: linear-gradient(135deg, #16222A, #3A6073);
+        min-height: 100vh;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 700px;
+        background: rgba(255,255,255,0.15);
+        backdrop-filter: blur(18px);
+        border-radius: 20px;
+        padding: 35px;
+        margin-top: 20px;
+        color: #fff;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+        animation: fadeIn .7s ease-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(40px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+        margin-top: 0;
+        font-size: 30px;
+        text-align: center;
+        font-weight: bold;
+        margin-bottom: 25px;
+    }
+
+    .section {
+        margin-bottom: 22px;
+    }
+
+    .section-title {
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 6px;
+        opacity: 0.9;
+    }
+
+    .text-box {
+        background: rgba(255,255,255,0.12);
+        padding: 12px 15px;
+        border-radius: 12px;
+        font-size: 15px;
+        line-height: 1.5;
+        color: #fff;
+    }
+
+    /* Status Badge */
+    .badge {
+        display: inline-block;
+        padding: 6px 12px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: bold;
+        text-transform: capitalize;
+        margin-left: 6px;
+    }
+
+    .pending     { background: #f1c40f; color: #000; }
+    .inprogress  { background: #3498db; }
+    .completed   { background: #2ecc71; }
+    .onhold      { background: #e67e22; }
+
+    /* Action Buttons */
+    .actions {
+        margin-top: 25px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .btn {
+        padding: 10px 16px;
+        border-radius: 10px;
+        text-decoration: none;
+        color: #fff;
+        font-size: 15px;
+        font-weight: 600;
+        background: rgba(255,255,255,0.25);
+        backdrop-filter: blur(10px);
+        transition: 0.25s;
+    }
+
+    .btn:hover {
+        transform: translateY(-3px);
+        background: rgba(255,255,255,0.45);
+    }
+
+    .file-link {
+        display: inline-block;
+        padding: 10px 14px;
+        border-radius: 10px;
+        background: rgba(0,0,0,0.35);
+        margin-top: 12px;
+        color: #fff;
+        font-size: 14px;
+        text-decoration: none;
+        transition: .25s;
+    }
+    
+    .file-link:hover {
+        background: rgba(0,0,0,0.55);
+    }
+
+    @media(max-width: 520px) {
+        .container {
+            padding: 25px;
+        }
+        h2 {
+            font-size: 24px;
+        }
+    }
